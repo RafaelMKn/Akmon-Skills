@@ -8,7 +8,7 @@
 
 Oficina de **Agent Skills** para harnesses de IA (**Google Antigravity**, **Claude Code**, **Codex**, **OpenClaw**, **Hermes**). Cada peça sai de operação real, é saneada na bancada e fica pronta para ser levada à forja de quem for usar.
 
-**Peças no estoque:** 180 skills em 6 bancadas temáticas.
+**Peças no estoque:** 197 skills em 7 bancadas temáticas.
 
 ## Skill padrão editável: `akmon`
 
@@ -67,44 +67,46 @@ Skills especializadas em orquestração, arquitetura de workflows, depuração, 
 | **[`radar-n8n`](01-automacao-n8n-make/radar-n8n/SKILL.md)** | Varre as instancias n8n e reporta erros por causa raiz. |
 | **[`using-n8n-mcp-skills`](01-automacao-n8n-make/using-n8n-mcp-skills/SKILL.md)** | Entry point for building, editing, validating, testing, or debugging n8n workflows through n8n-mcp. Use before any n8n w... |
 
-### [Design, UI Motion, 3D Web, Vídeo & Criativos](02-design-ui-motion-3d/README.md) (`02-design-ui-motion-3d/`) — 32 skills
+### [Design, UI, Motion, 3D & Vídeo](02-design-ui-motion-3d/README.md) (`02-design-ui-motion-3d/`) — 34 skills
 
-Skills para criação visual de alta fidelidade: WebGL/WebGPU (Three.js e R3F), GSAP ScrollTrigger, Framer Motion, animações em Canvas/Lottie, vídeo programático (Remotion, Manim) e criativos.
+Skills para interfaces web de alto padrão, design systems, animações (GSAP, Framer Motion, Lottie), 3D (Three.js/R3F), vídeos programáticos (Remotion, Manim, ASCII), decks HTML e relatórios visuais.
 
 | Skill | Resumo |
 |---|---|
-| **[`ad-creative`](02-design-ui-motion-3d/ad-creative/SKILL.md)** | Generate, iterate, and scale paid ad creative — hooks, headlines, descriptions, primary text, static image briefs, video... |
-| **[`animated-component-libraries`](02-design-ui-motion-3d/animated-component-libraries/SKILL.md)** | Pre-built animated React component collections combining Magic UI (150+ TypeScript/Tailwind/Motion components) and React... |
+| **[`ad-creative`](02-design-ui-motion-3d/ad-creative/SKILL.md)** | Generate, iterate, and scale paid ad creative — hooks, headlines, descriptions, primary text, static image briefs, vi... |
+| **[`animated-component-libraries`](02-design-ui-motion-3d/animated-component-libraries/SKILL.md)** | Pre-built animated React component collections combining Magic UI (150+ TypeScript/Tailwind/Motion components) and Re... |
 | **[`architecture-diagram`](02-design-ui-motion-3d/architecture-diagram/SKILL.md)** | Dark-themed SVG architecture/cloud/infra diagrams as HTML. |
 | **[`ascii-video`](02-design-ui-motion-3d/ascii-video/SKILL.md)** | ASCII video: convert video/audio to colored ASCII MP4/GIF. |
 | **[`baoyu-infographic`](02-design-ui-motion-3d/baoyu-infographic/SKILL.md)** | Infographics: 21 layouts x 21 styles (信息图, 可视化). |
-| **[`canvas`](02-design-ui-motion-3d/canvas/SKILL.md)** | A Codex Canvas is a live React app that the user can open beside the chat. You MUST use a canvas when the agent produces... |
+| **[`canvas`](02-design-ui-motion-3d/canvas/SKILL.md)** | A Codex Canvas is a live React app that the user can open beside the chat. You MUST use a canvas when the agent produ... |
 | **[`claude-design`](02-design-ui-motion-3d/claude-design/SKILL.md)** | Design one-off HTML artifacts (landing, deck, prototype). |
-| **[`design-dna`](02-design-ui-motion-3d/design-dna/SKILL.md)** | Extract, define, and apply design DNA across three dimensions: design system (tokens), design style (qualitative feel), ... |
+| **[`design-dna`](02-design-ui-motion-3d/design-dna/SKILL.md)** | Extract, define, and apply design DNA across three dimensions: design system (tokens), design style (qualitative feel... |
 | **[`design-md`](02-design-ui-motion-3d/design-md/SKILL.md)** | Author/validate/export Google's DESIGN.md token spec files. |
-| **[`design-system-extraction`](02-design-ui-motion-3d/design-system-extraction/SKILL.md)** | Use ao extrair design system de site ou app de referência. Gera design-system.html único que vira fonte obrigatória de U... |
+| **[`design-system-extraction`](02-design-ui-motion-3d/design-system-extraction/SKILL.md)** | Use ao extrair design system de site ou app de referência. Gera design-system.html único que vira fonte obrigatória d... |
 | **[`editorial-html-content`](02-design-ui-motion-3d/editorial-html-content/SKILL.md)** | Use para portais HTML e exportação de reportagens. |
-| **[`elevenlabs-motion`](02-design-ui-motion-3d/elevenlabs-motion/SKILL.md)** | Gera locuções pela API da ElevenLabs e entrega áudio com timings para sincronizar Reels, Shorts e vídeos em motion. Use ... |
-| **[`gsap-scrolltrigger`](02-design-ui-motion-3d/gsap-scrolltrigger/SKILL.md)** | Comprehensive skill for GSAP (GreenSock Animation Platform) and ScrollTrigger plugin. Use this skill when creating web a... |
-| **[`lightweight-3d-effects`](02-design-ui-motion-3d/lightweight-3d-effects/SKILL.md)** | Lightweight 3D effects for decorative elements and micro-interactions using Zdog, Vanta.js, and Vanilla-Tilt.js. Use thi... |
-| **[`lottie-animations`](02-design-ui-motion-3d/lottie-animations/SKILL.md)** | After Effects animation rendering for web and React applications. Use this skill when implementing Lottie animations, JS... |
+| **[`elevenlabs-motion`](02-design-ui-motion-3d/elevenlabs-motion/SKILL.md)** | Gera locuções pela API da ElevenLabs e entrega áudio com timings para sincronizar Reels, Shorts e vídeos em motion. U... |
+| **[`frontend-slides`](02-design-ui-motion-3d/frontend-slides/SKILL.md)** | Cria apresentações HTML 16:9 com animações, 34 templates visuais e estágio fixo, ou converte arquivos PPT/PPTX para w... |
+| **[`gsap-scrolltrigger`](02-design-ui-motion-3d/gsap-scrolltrigger/SKILL.md)** | Comprehensive skill for GSAP (GreenSock Animation Platform) and ScrollTrigger plugin. Use this skill when creating we... |
+| **[`lightweight-3d-effects`](02-design-ui-motion-3d/lightweight-3d-effects/SKILL.md)** | Lightweight 3D effects for decorative elements and micro-interactions using Zdog, Vanta.js, and Vanilla-Tilt.js. Use... |
+| **[`lottie-animations`](02-design-ui-motion-3d/lottie-animations/SKILL.md)** | After Effects animation rendering for web and React applications. Use this skill when implementing Lottie animations,... |
 | **[`manim-video`](02-design-ui-motion-3d/manim-video/SKILL.md)** | Manim CE animations: 3Blue1Brown math/algo videos. |
-| **[`modern-web-design`](02-design-ui-motion-3d/modern-web-design/SKILL.md)** | Modern web design trends, principles, and implementation patterns for 2024-2025. Use this skill when designing websites,... |
-| **[`motion-flux`](02-design-ui-motion-3d/motion-flux/SKILL.md)** | Conduz o pipeline editorial de vídeos em motion (Reels, Shorts, TikTok e anúncios verticais) — da pesquisa de referência... |
-| **[`motion-framer`](02-design-ui-motion-3d/motion-framer/SKILL.md)** | Modern animation library for React and JavaScript. Create smooth, production-ready animations with motion components, va... |
-| **[`motionmaxxing`](02-design-ui-motion-3d/motionmaxxing/SKILL.md)** | Direct and build professional motion-graphics films (launch videos, product promos, feature reveals, brand stings, kinet... |
-| **[`naming`](02-design-ui-motion-3d/naming/SKILL.md)** | Name products, SaaS, brands, open source projects, bots, and apps. Use when the user needs to name something, find a bra... |
+| **[`modern-web-design`](02-design-ui-motion-3d/modern-web-design/SKILL.md)** | Modern web design trends, principles, and implementation patterns for 2024-2025. Use this skill when designing websit... |
+| **[`motion-flux`](02-design-ui-motion-3d/motion-flux/SKILL.md)** | Conduz o pipeline editorial de vídeos em motion (Reels, Shorts, TikTok e anúncios verticais) — da pesquisa de referên... |
+| **[`motion-framer`](02-design-ui-motion-3d/motion-framer/SKILL.md)** | Modern animation library for React and JavaScript. Create smooth, production-ready animations with motion components,... |
+| **[`motionmaxxing`](02-design-ui-motion-3d/motionmaxxing/SKILL.md)** | Direct and build professional motion-graphics films (launch videos, product promos, feature reveals, brand stings, ki... |
+| **[`naming`](02-design-ui-motion-3d/naming/SKILL.md)** | Name products, SaaS, brands, open source projects, bots, and apps. Use when the user needs to name something, find a... |
 | **[`p5js`](02-design-ui-motion-3d/p5js/SKILL.md)** | p5.js sketches: gen art, shaders, interactive, 3D. |
 | **[`popular-web-designs`](02-design-ui-motion-3d/popular-web-designs/SKILL.md)** | 54 real design systems (Stripe, Linear, Vercel) as HTML/CSS. |
 | **[`product-visual-exploration`](02-design-ui-motion-3d/product-visual-exploration/SKILL.md)** | Use when exploring physical-product designs and mockups. |
-| **[`react-spring-physics`](02-design-ui-motion-3d/react-spring-physics/SKILL.md)** | Physics-based animation library combining React Spring (spring dynamics, gesture integration, 60fps animations) and Popm... |
-| **[`react-three-fiber`](02-design-ui-motion-3d/react-three-fiber/SKILL.md)** | Build declarative 3D scenes with React Three Fiber (R3F) - a React renderer for Three.js. Use when building interactive ... |
+| **[`react-spring-physics`](02-design-ui-motion-3d/react-spring-physics/SKILL.md)** | Physics-based animation library combining React Spring (spring dynamics, gesture integration, 60fps animations) and P... |
+| **[`react-three-fiber`](02-design-ui-motion-3d/react-three-fiber/SKILL.md)** | Build declarative 3D scenes with React Three Fiber (R3F) - a React renderer for Three.js. Use when building interacti... |
 | **[`redesign-landing-page`](02-design-ui-motion-3d/redesign-landing-page/SKILL.md)** | Use when redesigning a landing page or site brand. |
-| **[`remotion-video`](02-design-ui-motion-3d/remotion-video/SKILL.md)** | Use when you need to render an actual video file with Remotion — React compositions, the Composition/Sequence/Transition... |
-| **[`scroll-reveal-libraries`](02-design-ui-motion-3d/scroll-reveal-libraries/SKILL.md)** | Simple scroll-triggered reveal animations using AOS (Animate On Scroll). Use this skill when building marketing pages, l... |
+| **[`remotion-video`](02-design-ui-motion-3d/remotion-video/SKILL.md)** | Use when you need to render an actual video file with Remotion — React compositions, the Composition/Sequence/Transit... |
+| **[`scroll-reveal-libraries`](02-design-ui-motion-3d/scroll-reveal-libraries/SKILL.md)** | Simple scroll-triggered reveal animations using AOS (Animate On Scroll). Use this skill when building marketing pages... |
 | **[`songwriting-and-ai-music`](02-design-ui-motion-3d/songwriting-and-ai-music/SKILL.md)** | Songwriting craft and Suno AI music prompts. |
-| **[`threejs-webgl`](02-design-ui-motion-3d/threejs-webgl/SKILL.md)** | Comprehensive skill for Three.js 3D web development. Use this skill when building interactive 3D scenes, WebGL/WebGPU ap... |
-| **[`web3d-integration-patterns`](02-design-ui-motion-3d/web3d-integration-patterns/SKILL.md)** | Meta-skill for combining Three.js, GSAP ScrollTrigger, React Three Fiber, Motion, and React Spring for complex 3D web ex... |
+| **[`threejs-webgl`](02-design-ui-motion-3d/threejs-webgl/SKILL.md)** | Comprehensive skill for Three.js 3D web development. Use this skill when building interactive 3D scenes, WebGL/WebGPU... |
+| **[`vitrine`](02-design-ui-motion-3d/vitrine/SKILL.md)** | Transforma dados de métricas em relatório/dashboard HTML autossuficiente e interativo com marca própria, pronto para... |
+| **[`web3d-integration-patterns`](02-design-ui-motion-3d/web3d-integration-patterns/SKILL.md)** | Meta-skill for combining Three.js, GSAP ScrollTrigger, React Three Fiber, Motion, and React Spring for complex 3D web... |
 
 ### [Agentes Autônomos & Engenharia de Prompt](03-agentes-ia-prompts/README.md) (`03-agentes-ia-prompts/`) — 10 skills
 
@@ -215,12 +217,13 @@ Skills para engenharia de software (TDD, debugging sistemático, code review, sp
 | **[`cursor-cli-config`](05-dev-harness-cli/cursor-cli-config/SKILL.md)** | Consulta e altera as preferências da CLI do Cursor em ~/.cursor/cli-config.json (permissões, modo de aprovação, vim, exi... |
 | **[`cursor-editor-settings`](05-dev-harness-cli/cursor-editor-settings/SKILL.md)** | Altera as configurações do usuário do editor Cursor (settings.json do perfil de usuário), preservando o resto do arquivo... |
 
-### [Produtividade, Pesquisa, Documentos & Mídia](06-produtividade-pesquisa-docs/README.md) (`06-produtividade-pesquisa-docs/`) — 37 skills
+### [Produtividade, Pesquisa, Documentos & Mídia](06-produtividade-pesquisa-docs/README.md) (`06-produtividade-pesquisa-docs/`) — 40 skills
 
-Skills para automação de escritório (Word, Excel, PDF, PowerPoint), Google Workspace, PKM (Obsidian), pesquisa acadêmica (arXiv), inteligência de mercado, email de terminal e transcrições de mídia.
+Skills para automação de escritório (Word, Excel, PDF, PowerPoint), análise determinística de planilhas, estudo com revisão espaçada, conformidade/auditoria, Google Workspace, PKM (Obsidian), pesquisa acadêmica e mídia.
 
 | Skill | Resumo |
 |---|---|
+| **[`alambique`](06-produtividade-pesquisa-docs/alambique/SKILL.md)** | Destilador de conteúdo e estudo com revisão espaçada (SM-2) em PT-BR. Use para resumir vídeos, aulas, podcasts ou art... |
 | **[`apple-notes`](06-produtividade-pesquisa-docs/apple-notes/SKILL.md)** | Manage Apple Notes via memo CLI: create, search, edit. |
 | **[`apple-reminders`](06-produtividade-pesquisa-docs/apple-reminders/SKILL.md)** | Apple Reminders via remindctl: add, list, complete. |
 | **[`arxiv`](06-produtividade-pesquisa-docs/arxiv/SKILL.md)** | Search arXiv papers by keyword, author, category, or ID. |
@@ -232,7 +235,9 @@ Skills para automação de escritório (Word, Excel, PDF, PowerPoint), Google Wo
 | **[`documentos-dados-publicos`](06-produtividade-pesquisa-docs/documentos-dados-publicos/SKILL.md)** | Use ao coletar documentos e bases oficiais em lote. |
 | **[`docx`](06-produtividade-pesquisa-docs/docx/SKILL.md)** | Create, read, edit, template, and review Word .docx files. |
 | **[`email-inbox-triage`](06-produtividade-pesquisa-docs/email-inbox-triage/SKILL.md)** | Triage an inbox: prioritize threads, draft replies safely. |
+| **[`esquadro`](06-produtividade-pesquisa-docs/esquadro/SKILL.md)** | Auditor de conformidade e qualidade em PT-BR (LGPD, ISO 9001/27001, NRs e fiscalizações). Use para montar checklists... |
 | **[`findmy`](06-produtividade-pesquisa-docs/findmy/SKILL.md)** | Track Apple devices/AirTags via FindMy.app on macOS. |
+| **[`garimpo`](06-produtividade-pesquisa-docs/garimpo/SKILL.md)** | Analista determinístico de planilhas e CSVs em PT-BR usando Python puro. Use para perfilar colunas, agrupar, filtrar,... |
 | **[`gif-search`](06-produtividade-pesquisa-docs/gif-search/SKILL.md)** | Search/download GIFs from Tenor via curl + jq. |
 | **[`google-workspace`](06-produtividade-pesquisa-docs/google-workspace/SKILL.md)** | Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python. |
 | **[`grounded-citations`](06-produtividade-pesquisa-docs/grounded-citations/SKILL.md)** | Ground answers and documents in cited, verifiable sources. |
@@ -250,7 +255,7 @@ Skills para automação de escritório (Word, Excel, PDF, PowerPoint), Google Wo
 | **[`powerpoint`](06-produtividade-pesquisa-docs/powerpoint/SKILL.md)** | Create, read, edit .pptx decks with python-pptx. |
 | **[`product-price-monitor`](06-produtividade-pesquisa-docs/product-price-monitor/SKILL.md)** | Watch product, flight, or listing prices; alert on target. |
 | **[`relatorio-resultados-cliente`](06-produtividade-pesquisa-docs/relatorio-resultados-cliente/SKILL.md)** | Use when building a client results/metrics report. |
-| **[`shark-tank`](06-produtividade-pesquisa-docs/shark-tank/SKILL.md)** | Avalia e estressa uma ideia de negócio ou projeto como se fosse a banca do Shark Tank. Questiona premissas, destrincha m... |
+| **[`shark-tank`](06-produtividade-pesquisa-docs/shark-tank/SKILL.md)** | Avalia e estressa uma ideia de negócio ou projeto como se fosse a banca do Shark Tank. Questiona premissas, destrinch... |
 | **[`songsee`](06-produtividade-pesquisa-docs/songsee/SKILL.md)** | Audio spectrograms/features (mel, chroma, MFCC) via CLI. |
 | **[`teams-meeting-pipeline`](06-produtividade-pesquisa-docs/teams-meeting-pipeline/SKILL.md)** | Teams meeting summaries, job replay, Graph subscriptions. |
 | **[`weekly-review-planning`](06-produtividade-pesquisa-docs/weekly-review-planning/SKILL.md)** | Weekly reset: commitments, stalled work, next-week plan. |
@@ -258,6 +263,25 @@ Skills para automação de escritório (Word, Excel, PDF, PowerPoint), Google Wo
 | **[`xlsx`](06-produtividade-pesquisa-docs/xlsx/SKILL.md)** | Create, read, edit Excel .xlsx workbooks and CSVs. |
 | **[`xurl`](06-produtividade-pesquisa-docs/xurl/SKILL.md)** | X/Twitter via xurl CLI: raw post search, posting, DM, media. |
 | **[`youtube-content`](06-produtividade-pesquisa-docs/youtube-content/SKILL.md)** | YouTube transcripts to summaries, threads, blogs. |
+
+### [Negócios, Operações, Comercial & Financeiro](07-negocios-operacoes-comercial/README.md) (`07-negocios-operacoes-comercial/`) — 12 skills
+
+Skills em PT-BR para operação de agências, consultorias e negócios de serviço: escopo de projetos de IA, precificação, onboarding, retenção/CS, financeiro (mini-CFO), recebíveis, fiscal BR, tráfego pago, e-mail marketing, posicionamento, negociação e prova social.
+
+| Skill | Resumo |
+|---|---|
+| **[`ancora`](07-negocios-operacoes-comercial/ancora/SKILL.md)** | Retenção de clientes recorrentes e Customer Success em PT-BR. Use para acompanhar saúde da carteira (verde/amarelo/ve... |
+| **[`aplauso`](07-negocios-operacoes-comercial/aplauso/SKILL.md)** | Motor de reputação, prova social e indicações em PT-BR. Use para pedir avaliações no momento certo, catalogar depoime... |
+| **[`baliza`](07-negocios-operacoes-comercial/baliza/SKILL.md)** | Posicionamento e diferenciação competitiva em PT-BR. Use para mapear concorrentes, encontrar espaços vazios de mercad... |
+| **[`cais`](07-negocios-operacoes-comercial/cais/SKILL.md)** | Onboarding e intake de cliente novo em PT-BR. Use após fechar uma venda para dar boas-vindas, rodar questionário de i... |
+| **[`farol`](07-negocios-operacoes-comercial/farol/SKILL.md)** | Analista financeiro (mini-CFO) em PT-BR usando CSV local. Use para fechamento mensal, cálculo de sobra, margem por se... |
+| **[`fiel`](07-negocios-operacoes-comercial/fiel/SKILL.md)** | Precificação estratégica em PT-BR para serviços e agências. Use para diagnosticar margem e ponto de equilíbrio, escol... |
+| **[`fisco`](07-negocios-operacoes-comercial/fisco/SKILL.md)** | Organizador fiscal brasileiro em PT-BR. Use para manter calendário de obrigações (DAS, declarações, envio ao contador... |
+| **[`missiva`](07-negocios-operacoes-comercial/missiva/SKILL.md)** | Sistema de e-mail marketing e newsletter em PT-BR. Use para higiene e segmentação de lista, sequências de ciclo de vi... |
+| **[`planta`](07-negocios-operacoes-comercial/planta/SKILL.md)** | Escritório de projetos de automação e IA para agências e consultores em PT-BR. Use para levantar briefing, mapear pro... |
+| **[`regua`](07-negocios-operacoes-comercial/regua/SKILL.md)** | Controle de recebíveis e régua de cobrança humanizada em PT-BR. Use para cadastrar valores a receber, acompanhar atra... |
+| **[`tato`](07-negocios-operacoes-comercial/tato/SKILL.md)** | Co-piloto de conversas difíceis e negociação em PT-BR. Use para redigir ou responder mensagens delicadas, recusar ped... |
+| **[`turbina`](07-negocios-operacoes-comercial/turbina/SKILL.md)** | Copiloto de tráfego pago (Meta Ads e Google Ads) em PT-BR. Use para estruturar campanhas, calcular verba e ROAS/CPA d... |
 
 ## Como levar uma peça para a sua forja
 

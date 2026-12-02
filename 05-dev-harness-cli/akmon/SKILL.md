@@ -139,6 +139,12 @@ Fora da Desambiguação acima: uma linha por área, com todas as skills dela. O 
 | Linux e pasta de projetos | `linux-power-management`, `linux-desktop-customization`, `linux-app-management`, `linux-memory-swap-tuning`, `linux-audio-pipewire`, `limpeza-workspace-dev` |
 | Contexto de projeto, dados públicos, briefing | `guia-contexto-projeto`, `documentos-dados-publicos` (lote de bases oficiais) |
 
+| Apresentações HTML e painéis de cliente | `frontend-slides` (decks HTML 16:9 e `.pptx` → HTML/PDF), `vitrine` (dashboard HTML de métricas p/ cliente) |
+| Planilhas, estudo (SM-2) e conformidade | `garimpo` (análise determinística de CSV em Python), `alambique` (resumo + revisão espaçada SM-2), `esquadro` (auditoria LGPD/ISO/NR + 5W2H) |
+| Agência e ciclo de clientes (PT-BR) | `planta` (escopo, ROI e proposta de automação/IA), `fiel` (precificação 3 faixas e margem), `cais` (onboarding/intake), `ancora` (retenção/CS/MRR), `tato` (conversas difíceis/negociação) |
+| Financeiro, cobrança e fiscal BR | `farol` (mini-CFO mensal em CSV), `regua` (recebíveis e cobrança humanizada), `fisco` (obrigações DAS, Fator R, Simples × Presumido) |
+| Marketing pago, e-mail, posicionamento e prova social | `turbina` (Meta/Google Ads, ROAS, fadiga), `missiva` (e-mail marketing, SPF/DKIM/DMARC), `baliza` (posicionamento competitivo), `aplauso` (reviews, depoimentos e indicações) |
+
 ## Cadeias frequentes
 
 - **Fluxo em produção quebrado:** `radar-n8n` → `incident-forensics` → `n8n-correcao-producao`.

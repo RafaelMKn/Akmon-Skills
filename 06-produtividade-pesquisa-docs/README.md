@@ -1,11 +1,12 @@
 # Produtividade, Pesquisa, Documentos & Mídia
 
-> Skills para automação de escritório (Word, Excel, PDF, PowerPoint), Google Workspace, PKM (Obsidian), pesquisa acadêmica (arXiv), inteligência de mercado, email de terminal e transcrições de mídia.
+> Skills para automação de escritório (Word, Excel, PDF, PowerPoint), análise determinística de planilhas, estudo com revisão espaçada, conformidade/auditoria, Google Workspace, PKM (Obsidian), pesquisa acadêmica e mídia.
 
-Total de skills nesta categoria: **37**
+Total de skills nesta categoria: **40**
 
 | Skill | Descrição |
 |---|---|
+| **[`alambique`](alambique/SKILL.md)** | Destilador de conteúdo e estudo com revisão espaçada (SM-2) em PT-BR. Use para resumir vídeos, aulas, podcasts ou artigos em camadas, gerar ações práticas e criar/revisar cartões de fixação sem inventar conteúdo. |
 | **[`apple-notes`](apple-notes/SKILL.md)** | Manage Apple Notes via memo CLI: create, search, edit. |
 | **[`apple-reminders`](apple-reminders/SKILL.md)** | Apple Reminders via remindctl: add, list, complete. |
 | **[`arxiv`](arxiv/SKILL.md)** | Search arXiv papers by keyword, author, category, or ID. |
@@ -17,7 +18,9 @@ Total de skills nesta categoria: **37**
 | **[`documentos-dados-publicos`](documentos-dados-publicos/SKILL.md)** | Use ao coletar documentos e bases oficiais em lote. |
 | **[`docx`](docx/SKILL.md)** | Create, read, edit, template, and review Word .docx files. |
 | **[`email-inbox-triage`](email-inbox-triage/SKILL.md)** | Triage an inbox: prioritize threads, draft replies safely. |
+| **[`esquadro`](esquadro/SKILL.md)** | Auditor de conformidade e qualidade em PT-BR (LGPD, ISO 9001/27001, NRs e fiscalizações). Use para montar checklists de normas, auditar itens, registrar não-conformidades com causa-raiz, plano de ação 5W2H (PDCA) e relatório HTML. |
 | **[`findmy`](findmy/SKILL.md)** | Track Apple devices/AirTags via FindMy.app on macOS. |
+| **[`garimpo`](garimpo/SKILL.md)** | Analista determinístico de planilhas e CSVs em PT-BR usando Python puro. Use para perfilar colunas, agrupar, filtrar, gerar rankings, tendências e cruzamentos de qualquer tabela com contas exatas e sem inventar números. |
 | **[`gif-search`](gif-search/SKILL.md)** | Search/download GIFs from Tenor via curl + jq. |
 | **[`google-workspace`](google-workspace/SKILL.md)** | Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python. |
 | **[`grounded-citations`](grounded-citations/SKILL.md)** | Ground answers and documents in cited, verifiable sources. |

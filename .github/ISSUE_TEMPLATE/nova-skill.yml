@@ -25,6 +25,7 @@ body:
         - 04-backend-apis-banco
         - 05-dev-harness-cli
         - 06-produtividade-pesquisa-docs
+        - 07-negocios-operacoes-comercial
     validations:
       required: true
   - type: textarea
