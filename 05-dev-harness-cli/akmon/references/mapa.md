@@ -273,3 +273,32 @@ O script `scripts/checar_mapa.py` lê as linhas que começam com `` | `nome` | `
 | `baliza` | Posicionamento e diferenciação competitiva em PT-BR: mapa de concorrentes, espaço vazio e prova nós × eles | Definir posicionamento, mapear concorrentes ou validar diferenciais |
 | `tato` | Co-piloto de conversas difíceis e negociação em PT-BR: recusar pedidos, impor limites, cliente irritado, preço/prazo | Redigir mensagem delicada, dar feedback difícil ou negociar sem atrito |
 | `aplauso` | Motor de reputação, prova social e indicações em PT-BR: pedir reviews, catalogar depoimentos, responder avaliações e indicações | Pedir avaliações, organizar prova social ou estruturar programa de indicações |
+
+## Segurança Ofensiva & AppSec (somente com autorização por escrito ou sistema próprio)
+
+> **Gate obrigatório:** nunca selecione estas skills sem confirmação de que o alvo é sistema próprio ou tem autorização formal por escrito e escopo definido. Sem autorização, recuse e informe o requisito.
+
+| Skill | Faz | Chame quando |
+|---|---|---|
+| `offensive-api-abuse` | Testes autorizados de abuso de lógica de API (rate limit, enumeração, mass assignment) | Revisão AppSec/pentest autorizado de abuso de API |
+| `offensive-api-security` | Metodologia autorizada de segurança de APIs REST/GraphQL (BOLA, BFLA, endpoints) | Auditoria autorizada de segurança de API |
+| `offensive-business-logic` | Testes autorizados de falhas de regra de negócio (fluxo, preço, estado, privilégio) | Auditoria autorizada de lógica de negócio |
+| `offensive-cicd-pipeline` | Testes autorizados de segurança em pipelines CI/CD (runners, triggers, injeção de workflow) | Revisão AppSec autorizada de pipelines CI/CD |
+| `offensive-cicd-secrets` | Auditoria autorizada de vazamento e exposição de segredos em CI/CD | Revisão autorizada de gestão de segredos em CI/CD |
+| `offensive-cloud` | Metodologia autorizada de revisão de segurança em ambientes cloud (IAM, metadados, storage) | Auditoria AppSec/cloud autorizada |
+| `offensive-deserialization` | Testes autorizados de desserialização insegura em aplicações web | Revisão AppSec autorizada de desserialização |
+| `offensive-file-upload` | Testes autorizados de validação e armazenamento seguro de uploads de arquivos | Revisão AppSec autorizada de upload de arquivos |
+| `offensive-graphql` | Testes autorizados de segurança em endpoints GraphQL (introspecção, batching, autorização) | Auditoria autorizada de API GraphQL |
+| `offensive-idor` | Testes autorizados de IDOR/BOLA (controle de acesso em objetos diretos) | Revisão AppSec autorizada de controle de acesso/IDOR |
+| `offensive-jwt` | Testes autorizados de falhas em tokens JWT (alg=none, key confusion, assinatura) | Revisão AppSec autorizada de autenticação JWT |
+| `offensive-oauth` | Testes autorizados de fluxos OAuth 2.0/OIDC (redirect_uri, CSRF/state, vazamento de token) | Auditoria autorizada de fluxos OAuth/OIDC |
+| `offensive-open-redirect` | Testes autorizados de redirecionamento aberto e encadeamento com OAuth/phishing | Revisão AppSec autorizada de open redirect |
+| `offensive-parameter-pollution` | Testes autorizados de HTTP Parameter Pollution (HPP) em camadas web e proxy | Revisão AppSec autorizada de poluição de parâmetros |
+| `offensive-race-condition` | Testes autorizados de condições de corrida (TOCTOU, concorrência em transações) | Revisão AppSec autorizada de race conditions |
+| `offensive-rce` | Metodologia autorizada de identificação e correção de vetores de execução remota de código | Revisão AppSec autorizada de riscos de RCE |
+| `offensive-request-smuggling` | Testes autorizados de HTTP Request Smuggling (CL.TE, TE.CL, HTTP/2 downgrade) | Revisão AppSec autorizada de proxy/request smuggling |
+| `offensive-sqli` | Testes autorizados de SQL Injection (detecção, impacto e parametrização defensiva) | Revisão AppSec autorizada de SQL Injection |
+| `offensive-ssrf` | Testes autorizados de Server-Side Request Forgery (SSRF) e proteção de metadados/rede interna | Revisão AppSec autorizada de SSRF |
+| `offensive-ssti` | Testes autorizados de Server-Side Template Injection (SSTI) em engines de template | Revisão AppSec autorizada de SSTI |
+| `offensive-xss` | Testes autorizados de Cross-Site Scripting (XSS refletido, armazenado, DOM) e sanitização | Revisão AppSec autorizada de XSS |
+| `offensive-xxe` | Testes autorizados de XML External Entity (XXE) e hardening de parsers XML | Revisão AppSec autorizada de parsers XML/XXE |

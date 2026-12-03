@@ -31,7 +31,7 @@ Uma skill nova entra quando cumpre **todos** os itens:
    ---
    ```
 3. **Sanitizada:** sem segredos, tokens, `.env`, e-mails, nomes de clientes ou dados pessoais.
-4. **Cabe numa categoria existente** (`01-` a `07-`).
+4. **Cabe numa categoria existente** (`01-` a `08-`).
 5. **Licença compatível:** conteúdo autoral seu sob MIT, ou de terceiros com licença permissiva (MIT, Apache-2.0, BSD), mantendo o `LICENSE` original na pasta e o crédito no `author`. Não aceitamos conteúdo sem licença ou com cláusula não comercial (NC).
 
 ## Regras para scripts
@@ -65,7 +65,7 @@ Skills podem trazer scripts (`scripts/`), porque agentes vão executá-los. Por 
 |---|---|
 | Tipo | `bug`, `new-skill`, `skill-fix`, `docs`, `ci` |
 | Status | `needs-triage`, `needs-info`, `accepted`, `wontfix`, `duplicate` |
-| Área | `area:01-automacao` … `area:07-negocios` |
+| Área | `area:01-automacao` … `area:08-seguranca-appsec` |
 
 ## Crédito
 

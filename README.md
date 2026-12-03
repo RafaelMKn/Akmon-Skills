@@ -8,7 +8,7 @@
 
 Oficina de **Agent Skills** para harnesses de IA (**Google Antigravity**, **Claude Code**, **Codex**, **OpenClaw**, **Hermes**). Cada peça sai de operação real, é saneada na bancada e fica pronta para ser levada à forja de quem for usar.
 
-**Peças no estoque:** 197 skills em 7 bancadas temáticas.
+**Peças no estoque:** 219 skills em 8 bancadas temáticas.
 
 ## Skill padrão editável: `akmon`
 
@@ -282,6 +282,35 @@ Skills em PT-BR para operação de agências, consultorias e negócios de servi�
 | **[`regua`](07-negocios-operacoes-comercial/regua/SKILL.md)** | Controle de recebíveis e régua de cobrança humanizada em PT-BR. Use para cadastrar valores a receber, acompanhar atra... |
 | **[`tato`](07-negocios-operacoes-comercial/tato/SKILL.md)** | Co-piloto de conversas difíceis e negociação em PT-BR. Use para redigir ou responder mensagens delicadas, recusar ped... |
 | **[`turbina`](07-negocios-operacoes-comercial/turbina/SKILL.md)** | Copiloto de tráfego pago (Meta Ads e Google Ads) em PT-BR. Use para estruturar campanhas, calcular verba e ROAS/CPA d... |
+
+### [Segurança Ofensiva & AppSec (Autorizado)](08-seguranca-appsec/README.md) (`08-seguranca-appsec/`) — 22 skills
+
+Metodologia AppSec e teste de segurança **exclusivamente em sistemas próprios ou com autorização por escrito e escopo definido** (Web, API, Auth, CI/CD e Cloud; sem evasão de WAF nem scripts executáveis).
+
+| Skill | Resumo |
+|---|---|
+| **[`offensive-api-abuse`](08-seguranca-appsec/offensive-api-abuse/SKILL.md)** | Advanced API exploitation methodology focused on business logic abuse and sophisticated attack patterns that bypass t... |
+| **[`offensive-api-security`](08-seguranca-appsec/offensive-api-security/SKILL.md)** | Comprehensive API security testing methodology covering REST, gRPC, and WebSocket attack surfaces. Addresses the full... |
+| **[`offensive-business-logic`](08-seguranca-appsec/offensive-business-logic/SKILL.md)** | Business logic vulnerability testing for web/mobile/API engagements. Covers workflow bypass, state machine violations... |
+| **[`offensive-cicd-pipeline`](08-seguranca-appsec/offensive-cicd-pipeline/SKILL.md)** | Comprehensive CI/CD pipeline exploitation methodology covering GitHub Actions injection vectors (expression injection... |
+| **[`offensive-cicd-secrets`](08-seguranca-appsec/offensive-cicd-secrets/SKILL.md)** | Comprehensive secrets extraction methodology targeting CI/CD environments across all major platforms. Covers environm... |
+| **[`offensive-cloud`](08-seguranca-appsec/offensive-cloud/SKILL.md)** | Cloud security attack methodology covering AWS, Azure, and GCP. Includes credential harvesting (IMDS, ~/.aws, env var... |
+| **[`offensive-deserialization`](08-seguranca-appsec/offensive-deserialization/SKILL.md)** | Insecure deserialization exploitation across Java, PHP, .NET, Python, Node.js, and Ruby. Covers gadget chain construc... |
+| **[`offensive-file-upload`](08-seguranca-appsec/offensive-file-upload/SKILL.md)** | File upload vulnerability checklist: MIME type bypass, extension bypass, magic byte manipulation, path traversal in f... |
+| **[`offensive-graphql`](08-seguranca-appsec/offensive-graphql/SKILL.md)** | Offensive methodology for attacking GraphQL APIs during penetration tests and bug bounty engagements. Covers the full... |
+| **[`offensive-idor`](08-seguranca-appsec/offensive-idor/SKILL.md)** | IDOR (Insecure Direct Object Reference) testing checklist: object ID enumeration, horizontal/vertical privilege escal... |
+| **[`offensive-jwt`](08-seguranca-appsec/offensive-jwt/SKILL.md)** | JWT attack methodology for penetration testers. Covers algorithm confusion (alg:none, RS256→HS256), weak HMAC secret... |
+| **[`offensive-oauth`](08-seguranca-appsec/offensive-oauth/SKILL.md)** | OAuth 2.0 attack checklist: authorization code interception, redirect_uri bypass, CSRF on OAuth flow, state parameter... |
+| **[`offensive-open-redirect`](08-seguranca-appsec/offensive-open-redirect/SKILL.md)** | Open redirect vulnerability checklist: parameter identification, bypass techniques (URL encoding, double slashes, CRL... |
+| **[`offensive-parameter-pollution`](08-seguranca-appsec/offensive-parameter-pollution/SKILL.md)** | HTTP parameter pollution (HPP) checklist: duplicate parameter injection, backend vs frontend parsing differences, WAF... |
+| **[`offensive-race-condition`](08-seguranca-appsec/offensive-race-condition/SKILL.md)** | Race condition (TOCTOU) testing checklist: identifying timing windows, Burp Suite Turbo Intruder, Last-Byte sync tech... |
+| **[`offensive-rce`](08-seguranca-appsec/offensive-rce/SKILL.md)** | Remote Code Execution testing checklist: OS command injection, SSTI-to-RCE, deserialization RCE, file upload RCE, XXE... |
+| **[`offensive-request-smuggling`](08-seguranca-appsec/offensive-request-smuggling/SKILL.md)** | HTTP request smuggling checklist: CL.TE, TE.CL, TE.TE variants, detection with timing and differential responses, WAF... |
+| **[`offensive-sqli`](08-seguranca-appsec/offensive-sqli/SKILL.md)** | SQL injection testing skill for offensive security assessments and bug bounty hunting. Covers error-based, UNION-base... |
+| **[`offensive-ssrf`](08-seguranca-appsec/offensive-ssrf/SKILL.md)** | Server-Side Request Forgery testing checklist: SSRF discovery, blind SSRF with out-of-band, cloud metadata endpoints... |
+| **[`offensive-ssti`](08-seguranca-appsec/offensive-ssti/SKILL.md)** | Dense description covering Server-Side Template Injection across Jinja2, Twig, Freemarker, Velocity, Pebble, Smarty,... |
+| **[`offensive-xss`](08-seguranca-appsec/offensive-xss/SKILL.md)** | Cross-Site Scripting testing checklist: stored/reflected/DOM/blind XSS discovery, polyglot payloads, CSP bypass, XSS... |
+| **[`offensive-xxe`](08-seguranca-appsec/offensive-xxe/SKILL.md)** | XML External Entity injection testing checklist: classic XXE, blind XXE (out-of-band), XXE via file upload (SVG/docx)... |
 
 ## Como levar uma peça para a sua forja
 
