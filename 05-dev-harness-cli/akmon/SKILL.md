@@ -145,6 +145,9 @@ Fora da Desambiguação acima: uma linha por área, com todas as skills dela. O 
 | Financeiro, cobrança e fiscal BR | `farol` (mini-CFO mensal em CSV), `regua` (recebíveis e cobrança humanizada), `fisco` (obrigações DAS, Fator R, Simples × Presumido) |
 | Marketing pago, e-mail, posicionamento e prova social | `turbina` (Meta/Google Ads, ROAS, fadiga), `missiva` (e-mail marketing, SPF/DKIM/DMARC), `baliza` (posicionamento competitivo), `aplauso` (reviews, depoimentos e indicações) |
 
+| AppSec / segurança autorizada — Web *(gate: só sistema próprio ou escopo autorizado por escrito)* | `offensive-sqli`, `offensive-xss`, `offensive-ssrf`, `offensive-idor`, `offensive-rce`, `offensive-ssti`, `offensive-xxe`, `offensive-deserialization`, `offensive-file-upload`, `offensive-graphql`, `offensive-business-logic`, `offensive-open-redirect`, `offensive-parameter-pollution`, `offensive-race-condition`, `offensive-request-smuggling` |
+| AppSec / segurança autorizada — API, Auth, CI/CD e Cloud *(gate: só sistema próprio ou escopo autorizado por escrito)* | `offensive-api-abuse`, `offensive-api-security`, `offensive-jwt`, `offensive-oauth`, `offensive-cicd-pipeline`, `offensive-cicd-secrets`, `offensive-cloud` |
+
 ## Cadeias frequentes
 
 - **Fluxo em produção quebrado:** `radar-n8n` → `incident-forensics` → `n8n-correcao-producao`.
@@ -163,6 +166,7 @@ Fora da Desambiguação acima: uma linha por área, com todas as skills dela. O 
 - **Fora do alcance do sistema atual:** skills de outro SO (ex.: `apple/*`, só macOS) e as que exigem toolset inativo (ex.: `sdlc-review`).
 - **Não empilhar skills.** Principal + apoio sob demanda; 5 skills "por garantia" só enchem contexto.
 - **O roteamento não pula gates.** Produção continua exigindo confirmação do alvo e backup.
+- **Gate AppSec (`08-seguranca-appsec`):** só selecionar para sistemas próprios ou engajamento com autorização por escrito e escopo definido; sem autorização, recusar e informar o requisito.
 - **Adaptar não é apagar:** não renomeie a skill nem tire `default`/`editable` do frontmatter; o
   carregamento automático chama a skill pelo nome. Ativar/desligar: `references/adaptar-ao-usuario.md` (fase 5).
 

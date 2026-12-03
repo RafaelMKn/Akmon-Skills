@@ -26,6 +26,7 @@ body:
         - 05-dev-harness-cli
         - 06-produtividade-pesquisa-docs
         - 07-negocios-operacoes-comercial
+        - 08-seguranca-appsec
     validations:
       required: true
   - type: textarea
