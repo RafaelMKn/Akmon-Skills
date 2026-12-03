@@ -251,3 +251,25 @@ O script `scripts/checar_mapa.py` lê as linhas que começam com `` | `nome` | `
 | `cursor-cli-statusline` | Linha de status personalizável do CLI | Configurar a status line |
 | `cursor-cli-config` | Ver e alterar configurações do CLI (arquivo JSON do usuário) | Mudar config do CLI |
 | `cursor-editor-settings` | Alterar settings.json do editor (tema, atalhos, preferências) | Mudar configuração do editor |
+
+## Negócios, Operações, Comercial, Financeiro & Apresentações
+
+| Skill | Faz | Chame quando |
+|---|---|---|
+| `frontend-slides` | Cria apresentações HTML 16:9 com animações, 34 templates e estágio fixo, ou converte PPT/PPTX para web e PDF local | Pitch deck, proposta visual ou conversão de PPTX para HTML/PDF |
+| `vitrine` | Transforma dados de métricas em relatório/dashboard HTML autossuficiente e interativo pronto para cliente ou PDF | Apresentar resultados de tráfego, vendas ou projetos em HTML/PDF |
+| `garimpo` | Analista determinístico de planilhas e CSVs em PT-BR usando Python puro (perfilar, agrupar, ranking, tendências, cruzar) | Analisar CSV/planilha com contas exatas sem inventar números |
+| `alambique` | Destilador de conteúdo e estudo com revisão espaçada (SM-2) em PT-BR para vídeos, aulas, podcasts ou artigos | Resumir aulas/vídeos/artigos em camadas e criar/revisar flashcards |
+| `esquadro` | Auditor de conformidade e qualidade em PT-BR (LGPD, ISO 9001/27001, NRs) com 5W2H (PDCA) e relatório HTML | Montar checklist de norma, auditar conformidade ou tratar não-conformidades |
+| `planta` | Escritório de projetos de automação e IA: briefing, mapa do processo, escopo dentro/fora, ROI, proposta HTML e entrega | Escopar, precificar ROI e montar proposta de projeto de automação/IA |
+| `fiel` | Precificação estratégica em PT-BR para serviços e agências (margem, equilíbrio, 3 faixas, reajuste e defesa de desconto) | Diagnosticar margem, montar tabela em 3 faixas ou responder pedido de desconto |
+| `cais` | Onboarding e intake de cliente novo em PT-BR: boas-vindas, cobrança de acessos/docs, combinado anti-scope-creep e kickoff | Integrar cliente recém-fechado ou cobrar acessos/documentos parados |
+| `ancora` | Retenção de clientes recorrentes e Customer Success em PT-BR (saúde verde/amarelo/vermelho, renovação, anti-churn, upsell, MRR) | Acompanhar carteira recorrente, prevenir churn ou planejar renovação/upsell |
+| `farol` | Analista financeiro (mini-CFO) em PT-BR via CSV local: fechamento mensal, margem por serviço/cliente, tendência e fôlego de caixa | Fazer fechamento mensal, ver sobra/margem ou checar fôlego de caixa |
+| `regua` | Controle de recebíveis e régua de cobrança humanizada em PT-BR com precisão Decimal e rascunhos de WhatsApp | Cadastrar recebíveis, acompanhar atrasos e redigir lembrete/cobrança |
+| `fisco` | Organizador fiscal brasileiro em PT-BR: calendário DAS/obrigações, Fator R, Simples × Presumido e guia da Reforma Tributária | Acompanhar obrigações fiscais BR, calcular Fator R ou comparar regimes |
+| `turbina` | Copiloto de tráfego pago (Meta Ads e Google Ads) em PT-BR: ROAS/CPA de equilíbrio, diagnóstico matar/ajustar/escalar e fadiga | Estruturar campanha, diagnosticar CSV de anúncios ou detectar fadiga |
+| `missiva` | Sistema de e-mail marketing e newsletter em PT-BR: higiene/segmentação, sequências, entregabilidade SPF/DKIM/DMARC e preflight | Planejar newsletter/sequências, higienizar lista ou checar entregabilidade |
+| `baliza` | Posicionamento e diferenciação competitiva em PT-BR: mapa de concorrentes, espaço vazio e prova nós × eles | Definir posicionamento, mapear concorrentes ou validar diferenciais |
+| `tato` | Co-piloto de conversas difíceis e negociação em PT-BR: recusar pedidos, impor limites, cliente irritado, preço/prazo | Redigir mensagem delicada, dar feedback difícil ou negociar sem atrito |
+| `aplauso` | Motor de reputação, prova social e indicações em PT-BR: pedir reviews, catalogar depoimentos, responder avaliações e indicações | Pedir avaliações, organizar prova social ou estruturar programa de indicações |

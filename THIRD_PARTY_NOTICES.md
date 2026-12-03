@@ -34,3 +34,9 @@ domain-modeling, grill-with-docs, grilling
 | prisma-client-api | MIT | Prisma (2025) |
 | last30days-skill | MIT | Matt Van Horn (2026) |
 | motionmaxxing | Apache-2.0 | Tejas Makwana — https://github.com/Tejashmakwana/motionmaxxing. Bundles GSAP 3.12.5 (GreenSock Standard License, **not open source**) and three.js (MIT); see the folder `NOTICE` |
+| frontend-slides | MIT | Zara Zhang (2025) |
+| vitrine | MIT | Vitrine (2026) |
+| fisco | MIT | Fisco (2026) |
+| alambique | MIT | Maestros da IA (2026) |
+| ancora, aplauso, baliza, cais, esquadro, farol, fiel, garimpo, missiva, planta, regua, tato | MIT | Maestria Academy (2026) |
+| turbina | MIT | Maestria Academy (Maestros da IA) (2026) |

@@ -1,8 +1,8 @@
-# Design, UI Motion, 3D Web, Vídeo & Criativos
+# Design, UI, Motion, 3D & Vídeo
 
-> Skills para criação visual de alta fidelidade: WebGL/WebGPU (Three.js e R3F), GSAP ScrollTrigger, Framer Motion, animações em Canvas/Lottie, vídeo programático (Remotion, Manim) e criativos.
+> Skills para interfaces web de alto padrão, design systems, animações (GSAP, Framer Motion, Lottie), 3D (Three.js/R3F), vídeos programáticos (Remotion, Manim, ASCII), decks HTML e relatórios visuais.
 
-Total de skills nesta categoria: **32**
+Total de skills nesta categoria: **34**
 
 | Skill | Descrição |
 |---|---|
@@ -18,6 +18,7 @@ Total de skills nesta categoria: **32**
 | **[`design-system-extraction`](design-system-extraction/SKILL.md)** | Use ao extrair design system de site ou app de referência. Gera design-system.html único que vira fonte obrigatória de UI para agentes. |
 | **[`editorial-html-content`](editorial-html-content/SKILL.md)** | Use para portais HTML e exportação de reportagens. |
 | **[`elevenlabs-motion`](elevenlabs-motion/SKILL.md)** | Gera locuções pela API da ElevenLabs e entrega áudio com timings para sincronizar Reels, Shorts e vídeos em motion. Use quando uma peça aprovada precisar de voz, escolha de voice_id, validação de cota ou alinhamento para beats e legendas. |
+| **[`frontend-slides`](frontend-slides/SKILL.md)** | Cria apresentações HTML 16:9 com animações, 34 templates visuais e estágio fixo, ou converte arquivos PPT/PPTX para web e PDF local. Use para montar pitch decks, propostas visuais e apresentações de alto acabamento. |
 | **[`gsap-scrolltrigger`](gsap-scrolltrigger/SKILL.md)** | Comprehensive skill for GSAP (GreenSock Animation Platform) and ScrollTrigger plugin. Use this skill when creating web animations, scroll-driven experiences, timelines, tweens, scroll-triggered animations, pinning, scrubbing, parallax effects, or animating DOM elements, SVG, Canvas, WebGL, or Three.js. Triggers on tasks involving GSAP, ScrollTrigger, smooth animations, scroll effects, or animation sequencing. |
 | **[`lightweight-3d-effects`](lightweight-3d-effects/SKILL.md)** | Lightweight 3D effects for decorative elements and micro-interactions using Zdog, Vanta.js, and Vanilla-Tilt.js. Use this skill when adding pseudo-3D illustrations, animated backgrounds, parallax tilt effects, decorative 3D elements, or subtle depth effects without heavy frameworks. Triggers on tasks involving Zdog pseudo-3D, Vanta.js backgrounds, Vanilla-Tilt parallax, card tilt effects, hero section animations, or lightweight landing page visuals. Ideal for performance-focused designs. |
 | **[`lottie-animations`](lottie-animations/SKILL.md)** | After Effects animation rendering for web and React applications. Use this skill when implementing Lottie animations, JSON vector animations, interactive animated icons, micro-interactions, or loading animations. Triggers on tasks involving Lottie, lottie-web, lottie-react, dotLottie, After Effects JSON export, bodymovin, animated SVG alternatives, or designer-created animations. Complements GSAP ScrollTrigger and Framer Motion for scroll-driven and interactive animations. |
@@ -37,6 +38,7 @@ Total de skills nesta categoria: **32**
 | **[`scroll-reveal-libraries`](scroll-reveal-libraries/SKILL.md)** | Simple scroll-triggered reveal animations using AOS (Animate On Scroll). Use this skill when building marketing pages, landing pages, or content-heavy sites requiring basic fade/slide effects without complex animation orchestration. Triggers on tasks involving scroll animations, scroll-triggered reveals, AOS, simple animations, or basic scroll effects. Alternative to GSAP ScrollTrigger and Locomotive Scroll for simpler use cases. Compare with motion-framer for React-specific animations. |
 | **[`songwriting-and-ai-music`](songwriting-and-ai-music/SKILL.md)** | Songwriting craft and Suno AI music prompts. |
 | **[`threejs-webgl`](threejs-webgl/SKILL.md)** | Comprehensive skill for Three.js 3D web development. Use this skill when building interactive 3D scenes, WebGL/WebGPU applications, product configurators, 3D visualizations, or immersive web experiences. Triggers on tasks involving Three.js, 3D rendering, scenes, cameras, meshes, materials, lights, animations, textures, or WebGL/WebGPU rendering. |
+| **[`vitrine`](vitrine/SKILL.md)** | Transforma dados de métricas em relatório/dashboard HTML autossuficiente e interativo com marca própria, pronto para enviar ao cliente ou imprimir em PDF. Use para apresentar resultados de tráfego, vendas ou projetos. |
 | **[`web3d-integration-patterns`](web3d-integration-patterns/SKILL.md)** | Meta-skill for combining Three.js, GSAP ScrollTrigger, React Three Fiber, Motion, and React Spring for complex 3D web experiences. Use when building applications that integrate multiple 3D and animation libraries, requiring architecture patterns, state management, and performance optimization across the stack. Triggers on tasks involving library integration, multi-library architectures, scroll-driven 3D experiences, physics-based 3D animations, or complex interactive 3D applications. |
 
 ---
