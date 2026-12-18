@@ -40,7 +40,8 @@ instalada ou removida depois (nesse caso, só as fases 2 a 7).
    clone só para leitura em diretório temporário (peça permissão se o harness exigir):
    `git clone --depth 1 https://github.com/RafaelMKn/skills-library.git <tmp>/skills-library`.
    Daqui em diante, `<biblioteca>` é essa pasta.
-3. **Leia o catálogo:** `<biblioteca>/README.md` (tabela por bancada) e
+3. **Leia o catálogo:** `<biblioteca>/README.pt-BR.md` (tabela por bancada). Em versões antigas
+   que ainda não têm esse arquivo, use `<biblioteca>/README.md`. Leia também
    `<biblioteca>/05-dev-harness-cli/akmon/references/mapa.md`.
 4. **Veja o que já está instalado** nos diretórios de skills do harness (fase 3) e liste os nomes.
    Skill já instalada não se reinstala por cima sem avisar.
