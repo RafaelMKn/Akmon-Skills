@@ -1,6 +1,6 @@
 # Segurança Ofensiva & AppSec (Autorizado)
 
-> Metodologia especialista de teste de segurança autorizado e revisão defensiva AppSec — cobrindo superfície Web (15), API (2), Auth (2), CI/CD (2) e Cloud (1). Subconjunto curado de 22 skills do projeto [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) (commit `6196ba7`, licença [MIT](LICENSE)), sem scripts executáveis nem ferramentas de evasão.
+> Metodologia especialista de teste de segurança autorizado e revisão defensiva AppSec — cobrindo superfície Web (15), API (2), Auth (2), CI/CD (2) e Cloud (1). Subconjunto curado de 22 skills do projeto [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) (commit `6196ba7`, licença [MIT](LICENSE), com o `LICENSE` original também em cada pasta de skill), sem scripts executáveis nem ferramentas de evasão.
 
 > **Gate de autorização (obrigatório):** estas skills só podem ser selecionadas e usadas contra **sistemas próprios** ou em engajamentos com **autorização por escrito e escopo definido**. Sem alvo autorizado, o agente não deve selecionar nem executar testes ofensivos — deve reportar a necessidade de autorização. **Proibido:** alvos de terceiros sem permissão, DoS/negação de serviço, evasão/anti-forensics com fim malicioso e uso fora de escopo.
 
