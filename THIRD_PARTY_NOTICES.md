@@ -42,6 +42,6 @@ domain-modeling, grill-with-docs, grilling
 | turbina | MIT | Maestria Academy (Maestros da IA) (2026) |
 
 ## SnailSploit/Claude-Red — MIT
-Copyright (c) 2024-2025 SnailSploit / Kai Aizen · https://github.com/SnailSploit/Claude-Red (commit `6196ba7`, licença completa em `08-seguranca-appsec/LICENSE`)
+Copyright (c) 2024-2025 SnailSploit / Kai Aizen · https://github.com/SnailSploit/Claude-Red (commit `6196ba7`, licença original copiada em cada pasta `08-seguranca-appsec/<skill>/LICENSE` e na raiz da bancada)
 
 offensive-api-abuse, offensive-api-security, offensive-business-logic, offensive-cicd-pipeline, offensive-cicd-secrets, offensive-cloud, offensive-deserialization, offensive-file-upload, offensive-graphql, offensive-idor, offensive-jwt, offensive-oauth, offensive-open-redirect, offensive-parameter-pollution, offensive-race-condition, offensive-rce, offensive-request-smuggling, offensive-sqli, offensive-ssrf, offensive-ssti, offensive-xss, offensive-xxe
